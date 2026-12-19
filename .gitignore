@@ -32,6 +32,7 @@ firestore-debug.log
 .env.test.local
 .env.production.local
 *.env*
+!.env.example
 # Redundant build artifacts
 /functions/next_build
 /functions/public
